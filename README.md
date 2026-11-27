@@ -1,8 +1,12 @@
-- 👋 Hi, I’m @saleemi-310
-- 👀 I’m interested in Data science and Machine learning 
-- 🌱 I’m currently enrolled in Computer science degree.
-- 💞️ I’m looking to collaborate on real world problems in the data science and ML domain
-<!---
-saleemi-310/saleemi-310 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Hey, I’m Saleemi — Marketing Engineer & AI Systems Builder
+
+I build at the intersection of **software, data analytics, and growth**. With a foundation in Computer Science and hands-on experience building e-commerce stores and running Meta & Google Ads, my focus is shipping practical systems that solve real business bottlenecks—not writing code in isolation.
+
+- **Currently building:** [saleemi.tech](https://saleemi.tech) — Service-as-a-Software and AI-assisted business systems for growing Shopify brands.
+- **Core stack & focus:** TypeScript / JavaScript, Data Analytics, AI Workflows, Paid Acquisition (Meta & Google Ads), E-commerce Ops.
+- **Mindset:** Distribution first. Build around real customer workflows, then turn the repeatable solutions into scalable software.
+
+---
+
+### Connect
+- **Startup:** [saleemi.tech](https://saleemi.tech)
