@@ -12,4 +12,4 @@ I build at the intersection of **software, data analytics, and growth**. With a 
 
 ### Connect
 - **Startup:** [saleemi.tech](https://saleemi.tech)
-- **Email:** [saad@saleemi.tech]
+- **Email:** saad@saleemi.tech
