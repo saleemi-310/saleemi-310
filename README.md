@@ -1,4 +1,4 @@
-### Hey, I’m Saleemi — Marketing Engineer & AI Systems Builder
+### Hey, I’m Saleemi & Marketing Engineer & AI Systems Builder
 
 I build at the intersection of **software, data analytics, and growth**. With a foundation in Computer Science and hands-on experience building e-commerce stores and running Meta & Google Ads, my focus is on shipping practical systems that solve real business bottlenecks, not writing code in isolation.
 
